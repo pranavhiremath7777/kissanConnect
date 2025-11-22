@@ -1,0 +1,357 @@
+.main {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+    padding-bottom: 60px;
+}
+
+.pageTitle {
+    text-align: center;
+    font-size: 36px;
+    color: #111827;
+    margin: 40px 0 32px;
+}
+
+.sectionTitle {
+    font-size: 24px;
+    color: #111827;
+    margin-bottom: 24px;
+    font-weight: 700;
+}
+
+/* Alerts Section */
+.alertsSection {
+    margin-bottom: 48px;
+}
+
+.alertsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.alertCard {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 4px solid;
+}
+
+.alertCard.warning {
+    border-left-color: #dc2626;
+}
+
+.alertCard.advisory {
+    border-left-color: #f59e0b;
+}
+
+.alertCard.info {
+    border-left-color: #10b981;
+}
+
+.alertCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.alertHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.alertIcon {
+    font-size: 32px;
+}
+
+.alertBadge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f3f4f6;
+}
+
+.alertTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.alertMessage {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.alertFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.validUntil {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.viewDetailsBtn {
+    background: none;
+    border: none;
+    color: #10b981;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.viewDetailsBtn:hover {
+    color: #059669;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modalContent {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 600px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: #f3f4f6;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.closeBtn:hover {
+    background: #e5e7eb;
+}
+
+.modalHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.modalIcon {
+    font-size: 48px;
+}
+
+.modalHeader h2 {
+    font-size: 24px;
+    color: #111827;
+}
+
+.modalMessage {
+    font-size: 16px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.recommendations {
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.recommendations h3 {
+    font-size: 18px;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+.recommendations ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recommendations li {
+    padding: 8px 0;
+    padding-left: 24px;
+    position: relative;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.recommendations li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-weight: 700;
+}
+
+.modalFooter {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* Current Weather */
+.currentWeather {
+    margin-bottom: 48px;
+}
+
+.weatherCard {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weatherMain {
+    text-align: center;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 32px;
+}
+
+.weatherMain h2 {
+    font-size: 24px;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+.temperature {
+    font-size: 64px;
+    font-weight: 700;
+    color: #10b981;
+    margin: 20px 0;
+}
+
+.condition {
+    font-size: 20px;
+    color: #6b7280;
+}
+
+.weatherDetails {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 24px;
+}
+
+.detailItem {
+    text-align: center;
+}
+
+.detailLabel {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+}
+
+.detailItem h3 {
+    font-size: 20px;
+    color: #111827;
+}
+
+/* Forecast Section */
+.forecastSection {
+    margin-bottom: 48px;
+}
+
+.forecastGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+}
+
+.forecastCard {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.forecastCard:hover {
+    transform: translateY(-4px);
+}
+
+.dayLabel {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+}
+
+.weatherIcon {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.forecastTemp {
+    font-size: 18px;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.forecastCondition {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+@media (max-width: 768px) {
+    .pageTitle {
+        font-size: 28px;
+    }
+
+    .alertsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .temperature {
+        font-size: 48px;
+    }
+
+    .forecastGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .modalContent {
+        padding: 24px;
+    }
+
+    .modalIcon {
+        font-size: 36px;
+    }
+}

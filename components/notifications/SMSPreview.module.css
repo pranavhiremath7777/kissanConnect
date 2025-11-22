@@ -1,0 +1,120 @@
+.phoneFrame {
+    max-width: 360px;
+    margin: 0 auto;
+    background: #000;
+    border-radius: 36px;
+    padding: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.phoneHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    color: white;
+    font-size: 12px;
+}
+
+.carrier,
+.battery {
+    flex: 1;
+}
+
+.time {
+    flex: 1;
+    text-align: center;
+    font-weight: 600;
+}
+
+.battery {
+    text-align: right;
+}
+
+.smsScreen {
+    background: white;
+    border-radius: 24px;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.smsHeader {
+    background: #f3f4f6;
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    color: #3b82f6;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.contactName {
+    font-weight: 600;
+    font-size: 16px;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.contactNumber {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.messageContainer {
+    padding: 20px;
+}
+
+.messageBubble {
+    background: #e5e7eb;
+    border-radius: 18px;
+    padding: 12px 16px;
+    max-width: 85%;
+    margin-bottom: 8px;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.messageText {
+    color: #111827;
+    font-size: 14px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.messageTime {
+    font-size: 11px;
+    color: #6b7280;
+    margin-top: 4px;
+    text-align: right;
+}
+
+.phoneFooter {
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.homeButton {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #374151;
+    border: 2px solid #4b5563;
+}

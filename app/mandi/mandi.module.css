@@ -1,0 +1,203 @@
+.main {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+    padding-bottom: 60px;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #065f46;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.filterSection {
+    max-width: 900px;
+    margin: 0 auto 32px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.searchBox {
+    flex: 1;
+    min-width: 250px;
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #9ca3af;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    background: white;
+    transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #10b981;
+}
+
+.searchInput::placeholder {
+    color: #9ca3af;
+}
+
+.filterBox {
+    position: relative;
+    min-width: 200px;
+}
+
+.filterIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #9ca3af;
+    z-index: 1;
+}
+
+.filterSelect {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239ca3af' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.filterSelect:focus {
+    outline: none;
+    border-color: #10b981;
+}
+
+.tableWrapper {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.headerRow {
+    background: #d1fae5;
+}
+
+.th {
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 700;
+    color: #065f46;
+    border-bottom: 2px solid #10b981;
+}
+
+.row {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s;
+}
+
+.row:hover {
+    background-color: #f9fafb;
+}
+
+.row:last-child {
+    border-bottom: none;
+}
+
+.td {
+    padding: 16px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.priceValue {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.trendUp {
+    font-size: 20px;
+}
+
+.trendDown {
+    font-size: 20px;
+}
+
+.trendStable {
+    font-size: 20px;
+    color: #9ca3af;
+}
+
+.changeUp {
+    color: #059669;
+    font-weight: 600;
+}
+
+.changeDown {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.changeStable {
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.noResults {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6b7280;
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .tableWrapper {
+        overflow-x: auto;
+    }
+
+    .table {
+        min-width: 600px;
+    }
+
+    .th,
+    .td {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+}

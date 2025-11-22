@@ -1,0 +1,393 @@
+.main {
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    padding-bottom: 60px;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Filter Bar Styles */
+.filterBar {
+    display: flex;
+    gap: 16px;
+    padding: 0 20px 24px;
+    align-items: center;
+    max-width: 1000px;
+    margin: -20px auto 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.searchBox {
+    flex: 1;
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.searchIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #9ca3af;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 16px 16px 16px 48px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 16px;
+    background: transparent;
+    transition: all 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #10b981;
+    background: white;
+}
+
+.filterSelect {
+    padding: 16px 24px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    background: white;
+    cursor: pointer;
+    min-width: 180px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s;
+    color: #374151;
+}
+
+.filterSelect:focus {
+    outline: none;
+    border-color: #10b981;
+}
+
+.locationBar {
+    background: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.locationIcon {
+    font-size: 20px;
+}
+
+.locationText {
+    flex: 1;
+    font-size: 16px;
+    color: #374151;
+}
+
+.changeLocationBtn {
+    padding: 8px 16px;
+    background: #f3f4f6;
+    border: none;
+    border-radius: 6px;
+    color: #10b981;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.changeLocationBtn:hover {
+    background: #e5e7eb;
+}
+
+.sectionTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.sectionSubtitle {
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.nearbySection {
+    margin-bottom: 48px;
+    background: #ecfdf5;
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #d1fae5;
+}
+
+.driversGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.driverCard {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.driverCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.nearbyCard {
+    border: 2px solid #10b981;
+}
+
+.cardHeader {
+    padding: 20px;
+    border-bottom: 1px solid #f3f4f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.driverName {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.vehicleType {
+    font-size: 14px;
+    color: #6b7280;
+    background: #f3f4f6;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.availableBadge,
+.unavailableBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.availableBadge {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.unavailableBadge {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.availableDot,
+.unavailableDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.availableDot {
+    background: #059669;
+}
+
+.unavailableDot {
+    background: #dc2626;
+}
+
+.cardBody {
+    padding: 20px;
+}
+
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.label {
+    color: #6b7280;
+}
+
+.value {
+    font-weight: 500;
+    color: #111827;
+}
+
+.distanceNear {
+    color: #059669;
+    font-weight: 700;
+}
+
+.nextAvailable {
+    margin-top: 12px;
+    padding: 8px;
+    background: #fff7ed;
+    color: #c2410c;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.statsRow {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #f3f4f6;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.cardActions {
+    padding: 20px;
+    background: #f9fafb;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.callBtn,
+.bookBtn,
+.notifyBtn {
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.callBtn {
+    background: white;
+    border: 1px solid #d1d5db;
+    color: #374151;
+}
+
+.callBtn:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+}
+
+.bookBtn {
+    background: #10b981;
+    color: white;
+}
+
+.bookBtn:hover {
+    background: #059669;
+}
+
+.notifyBtn {
+    grid-column: 1 / -1;
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+.notifyBtn:hover {
+    background: #e5e7eb;
+}
+
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.tab {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    color: #6b7280;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tabActive {
+    background: #111827;
+    color: white;
+}
+
+.noResults {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #6b7280;
+    background: white;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .filterBar {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 0;
+    }
+
+    .searchBox {
+        max-width: 100%;
+    }
+
+    .filterSelect {
+        width: 100%;
+    }
+
+    .locationBar {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .driversGrid {
+        grid-template-columns: 1fr;
+    }
+}

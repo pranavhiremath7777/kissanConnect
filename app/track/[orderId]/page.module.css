@@ -1,0 +1,411 @@
+.main {
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    padding-bottom: 4rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.trackingCard {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.5rem;
+}
+
+.orderId {
+    color: #6b7280;
+    font-size: 1rem;
+}
+
+.liveBadge {
+    background: #ef4444;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.mapContainer {
+    position: relative;
+    height: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    border: 1px solid #e5e7eb;
+}
+
+.mapImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.8;
+}
+
+.mapOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.routeLine {
+    width: 100%;
+    height: 4px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 2px;
+    position: relative;
+}
+
+.routeProgress {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 2px;
+    transition: width 2s linear;
+}
+
+.truckIcon {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    transition: left 2s linear;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    margin-bottom: 5px;
+    display: none;
+}
+
+.truckIcon:hover .tooltip {
+    display: block;
+}
+
+.mapPoints {
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    right: 10%;
+    height: 20px;
+}
+
+.point {
+    position: absolute;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111827;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.driverCard {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.driverInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.driverAvatar {
+    width: 50px;
+    height: 50px;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.driverActions {
+    display: flex;
+    gap: 10px;
+}
+
+.callBtn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.callBtn:hover {
+    background: #1d4ed8;
+}
+
+/* Timeline */
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: #e5e7eb;
+    z-index: 0;
+}
+
+.timelineStep {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.stepIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    background: #f3f4f6;
+    color: #9ca3af;
+    transition: all 0.3s;
+}
+
+.timelineStep.active .stepIcon {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.timelineStep.completed .stepIcon {
+    background: #10b981;
+    color: white;
+}
+
+.stepLabel {
+    font-weight: 600;
+    color: #374151;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.stepDesc {
+    color: #9ca3af;
+    text-align: center;
+    font-size: 0.8rem;
+    max-width: 120px;
+}
+
+.timelineStep.active .stepLabel {
+    color: #2563eb;
+}
+
+/* Info Cards */
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.infoCard {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: #f9fafb;
+}
+
+.infoCard.delivery {
+    background: #eff6ff;
+}
+
+.infoCard.address {
+    background: #f0fdf4;
+}
+
+.infoTitle {
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.infoContent {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.infoContent strong {
+    color: #111827;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+/* Order Items */
+.orderItems {
+    margin-top: 2rem;
+}
+
+.sectionTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 1.5rem;
+}
+
+.itemCard {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: #f9fafb;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.itemImage {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.itemDetails {
+    flex: 1;
+}
+
+.itemName {
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+
+.itemFarmer {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.itemPrice {
+    font-weight: 700;
+    color: #2563eb;
+    font-size: 1.25rem;
+}
+
+/* Current Status */
+.currentStatus {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.statusIcon {
+    font-size: 2rem;
+}
+
+.statusText h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.1rem;
+}
+
+.cancelBtn {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #fee2e2;
+    background: white;
+    color: #dc2626;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 1rem;
+}
+
+.cancelBtn:hover:not(:disabled) {
+    background: #fee2e2;
+}
+
+.cancelBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #f3f4f6;
+    color: #9ca3af;
+    border-color: #e5e7eb;
+}

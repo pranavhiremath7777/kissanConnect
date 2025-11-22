@@ -1,0 +1,134 @@
+.main {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    padding-bottom: 4rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 2rem;
+}
+
+.ordersList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.orderCard {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.orderHeader {
+    background: #f3f4f6;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.orderId {
+    font-weight: 600;
+    color: #374151;
+}
+
+.orderDate {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.orderBody {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.productInfo {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.productImage {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.productDetails h3 {
+    margin: 0 0 0.5rem 0;
+    color: #111827;
+}
+
+.productDetails p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.orderStatus {
+    text-align: right;
+}
+
+.statusBadge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.delivered {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.processing {
+    background: #fefce8;
+    color: #ca8a04;
+}
+
+.cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.trackBtn {
+    display: block;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.trackBtn:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .orderBody {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .orderStatus {
+        text-align: left;
+    }
+}
