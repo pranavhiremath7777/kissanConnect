@@ -19,7 +19,6 @@ export const metadata: Metadata = {
 };
 
 import { LanguageProvider } from "@/context/LanguageContext";
-import FloatingChatbot from "@/components/FloatingChatbot";
 
 export default function RootLayout({
   children,
@@ -31,7 +30,6 @@ export default function RootLayout({
       <body className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
         <LanguageProvider>
           {children}
-          <FloatingChatbot />
         </LanguageProvider>
       </body>
     </html>

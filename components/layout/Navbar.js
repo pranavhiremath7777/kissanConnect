@@ -8,7 +8,6 @@ import { useLanguage } from '@/context/LanguageContext';
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [user, setUser] = useState(null);
-    const [showAIDropdown, setShowAIDropdown] = useState(false);
     const [showSettingsDropdown, setShowSettingsDropdown] = useState(false);
     const router = useRouter();
     const { language, setLanguage, t } = useLanguage();
@@ -20,21 +19,6 @@ export default function Navbar() {
         if (isLoggedIn && currentUser) {
             setUser(currentUser);
         }
-
-        // Initialize Google Translate
-        window.googleTranslateElementInit = () => {
-            new window.google.translate.TranslateElement({
-                pageLanguage: 'en',
-                includedLanguages: 'en,hi,bn,mr,te,ta,gu,ur,kn,or,ml,pa,as',
-                autoDisplay: false
-            }, 'google_translate_element');
-        };
-
-        // Load Google Translate Script
-        const script = document.createElement('script');
-        script.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-        script.async = true;
-        document.body.appendChild(script);
     }, []);
 
     const handleLogout = () => {
@@ -43,29 +27,6 @@ export default function Navbar() {
         router.push('/');
     };
 
-    const handleLanguageClick = (langCode) => {
-        const select = document.querySelector('.goog-te-combo');
-        if (select) {
-            select.value = langCode;
-            select.dispatchEvent(new Event('change'));
-        }
-    };
-
-    const languages = [
-        { name: 'English', code: 'en' },
-        { name: 'Hindi', code: 'hi' },
-        { name: 'Bengali', code: 'bn' },
-        { name: 'Marathi', code: 'mr' },
-        { name: 'Telugu', code: 'te' },
-        { name: 'Tamil', code: 'ta' },
-        { name: 'Gujarati', code: 'gu' },
-        { name: 'Urdu', code: 'ur' },
-        { name: 'Kannada', code: 'kn' },
-        { name: 'Odia', code: 'or' },
-        { name: 'Malayalam', code: 'ml' },
-        { name: 'Punjabi', code: 'pa' },
-        { name: 'Assamese', code: 'as' }
-    ];
 
     return (
         <nav className={styles.navbar}>
@@ -79,11 +40,7 @@ export default function Navbar() {
                     <Link href="/mandi" className={styles.link} onClick={() => setIsOpen(false)}>{t('mandi')}</Link>
                     <Link href="/weather" className={styles.link} onClick={() => setIsOpen(false)}>{t('weather')}</Link>
                     <Link href="/transport" className={styles.link} onClick={() => setIsOpen(false)}>{t('transport')}</Link>
-                    {user && user.role === 'farmer' && (
-                        <Link href="/ai-features" className={styles.link} onClick={() => setIsOpen(false)}>🤖 AI Features</Link>
-                    )}
 
-                    {/* Settings Dropdown */}
                     <div className={styles.dropdown}>
                         <button
                             className={styles.link}
@@ -112,30 +69,6 @@ export default function Navbar() {
                                     <Link href="/about" className={styles.dropdownItem} onClick={() => { setIsOpen(false); setShowSettingsDropdown(false); }}>
                                         ℹ️ About Us
                                     </Link>
-
-                                    <div style={{ padding: '10px 15px', borderTop: '1px solid #eee' }}>
-                                        <p style={{ margin: '0 0 8px 0', fontSize: '0.85rem', color: '#666', fontWeight: '600' }}>Select Language</p>
-                                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '5px' }}>
-                                            {languages.map((lang) => (
-                                                <button
-                                                    key={lang.code}
-                                                    onClick={() => handleLanguageClick(lang.code)}
-                                                    style={{
-                                                        background: 'none',
-                                                        border: '1px solid #eee',
-                                                        borderRadius: '4px',
-                                                        padding: '4px',
-                                                        fontSize: '0.8rem',
-                                                        cursor: 'pointer',
-                                                        textAlign: 'left',
-                                                        color: '#333'
-                                                    }}
-                                                >
-                                                    {lang.name}
-                                                </button>
-                                            ))}
-                                        </div>
-                                    </div>
                                 </div>
                             </>
                         )}
@@ -165,7 +98,6 @@ export default function Navbar() {
                     <span></span>
                 </div>
             </div>
-            <div id="google_translate_element" style={{ position: 'absolute', top: '-9999px', left: '-9999px', height: 0, width: 0, overflow: 'hidden' }}></div>
         </nav>
     );
 }

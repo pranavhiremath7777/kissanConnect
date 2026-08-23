@@ -98,7 +98,7 @@ export default function Home() {
             <section className={styles.cta}>
                 <div className="container text-center">
                     <h2>Ready to Start Trading?</h2>
-                    <p>Join thousands of farmers and buyers on KrishiDirect today.</p>
+                    <p>Join thousands of farmers and buyers on KisanConnect today.</p>
                     <Link href="/login?mode=signup" className="btn btn-accent mt-4">Start Trading Now</Link>
                 </div>
             </section>

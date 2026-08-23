@@ -271,6 +271,7 @@ export default function FarmerDashboard() {
                                         <label>Crop Name</label>
                                         <input
                                             type="text"
+                                            name="name"
                                             placeholder="e.g. Wheat, Tomato"
                                             value={newListing.name}
                                             onChange={(e) => setNewListing({ ...newListing, name: e.target.value })}
@@ -282,6 +283,7 @@ export default function FarmerDashboard() {
                                             <label>Price (₹)</label>
                                             <input
                                                 type="number"
+                                                name="price"
                                                 placeholder="Price per unit"
                                                 value={newListing.price}
                                                 onChange={(e) => setNewListing({ ...newListing, price: e.target.value })}
@@ -291,7 +293,8 @@ export default function FarmerDashboard() {
                                         <div className={styles.formGroup}>
                                             <label>Quantity</label>
                                             <input
-                                                type="number"
+                                                type="text"
+                                                name="quantity"
                                                 placeholder="Available quantity"
                                                 value={newListing.quantity}
                                                 onChange={(e) => setNewListing({ ...newListing, quantity: e.target.value })}
@@ -303,6 +306,7 @@ export default function FarmerDashboard() {
                                         <label>Location</label>
                                         <input
                                             type="text"
+                                            name="location"
                                             placeholder="Village/City"
                                             value={newListing.location}
                                             onChange={(e) => setNewListing({ ...newListing, location: e.target.value })}
