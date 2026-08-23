@@ -53,7 +53,7 @@ export default function Home() {
                     <div className={styles.widgetGrid}>
                         {/* Weather Widget */}
                         <div className="card">
-                            <h3>🌦️ Today's Weather</h3>
+                            <h3>🌦️ Today&apos;s Weather</h3>
                             <div className={styles.weatherInfo}>
                                 <div className={styles.temp}>{weatherData.temp}°C</div>
                                 <div>

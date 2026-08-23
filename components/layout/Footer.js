@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -10,9 +11,9 @@ export default function Footer() {
                 </div>
                 <div className={styles.column}>
                     <h4>Quick Links</h4>
-                    <a href="/marketplace">Marketplace</a>
-                    <a href="/mandi">Mandi Prices</a>
-                    <a href="/weather">Weather Info</a>
+                    <Link href="/marketplace">Marketplace</Link>
+                    <Link href="/mandi">Mandi Prices</Link>
+                    <Link href="/weather">Weather Info</Link>
                 </div>
                 <div className={styles.column}>
                     <h4>Contact</h4>
